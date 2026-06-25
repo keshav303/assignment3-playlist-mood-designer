@@ -1,0 +1,259 @@
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#050510;
+  color:white;
+}
+
+.app{
+  min-height:100vh;
+  padding:28px;
+  background:
+    radial-gradient(circle at top left,#3b82f633,transparent 30%),
+    radial-gradient(circle at bottom right,#ec489933,transparent 35%),
+    #050510;
+}
+
+.hero{
+  max-width:1100px;
+  margin:0 auto 35px;
+  padding:22px 0;
+}
+
+.hero::before{
+  content:"🎵 MoodDesigner";
+  display:block;
+  font-size:22px;
+  font-weight:bold;
+  margin-bottom:45px;
+  color:#e5e7eb;
+}
+
+.hero h1{
+  font-size:54px;
+  letter-spacing:-1px;
+}
+
+.hero p{
+  color:#a1a1aa;
+  font-size:18px;
+  margin-top:10px;
+}
+
+.stats{
+  max-width:1100px;
+  margin:0 auto 25px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+
+.stats div{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+  padding:30px;
+  border-radius:24px;
+  box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+.stats h2{
+  font-size:34px;
+}
+
+.stats p{
+  color:#a1a1aa;
+  margin-top:8px;
+}
+
+.creator,.filters{
+  max-width:1100px;
+  margin:0 auto 25px;
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.creator input,.creator select{
+  background:#101827;
+  color:white;
+  border:1px solid #263247;
+  padding:14px;
+  border-radius:14px;
+  font-size:15px;
+}
+
+.creator button{
+  background:linear-gradient(135deg,#6366f1,#ec4899);
+  color:white;
+  border:none;
+  padding:14px 20px;
+  border-radius:14px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.filters button{
+  background:#101827;
+  color:#d4d4d8;
+  border:1px solid #263247;
+  padding:11px 18px;
+  border-radius:999px;
+  cursor:pointer;
+}
+
+.filters .active{
+  background:#2563eb;
+  color:white;
+}
+
+.dashboard{
+  max-width:1100px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+  gap:24px;
+}
+
+.playlist-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:28px;
+  padding:26px;
+  box-shadow:0 25px 70px rgba(0,0,0,.5);
+}
+
+.card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+.card-top h2{
+  font-size:28px;
+}
+
+.card-top span{
+  display:inline-block;
+  margin-top:8px;
+  background:#1d4ed8;
+  padding:7px 14px;
+  border-radius:999px;
+  font-size:14px;
+}
+
+.fav{
+  background:#111827;
+  border:1px solid #374151;
+  width:42px;
+  height:42px;
+  border-radius:14px;
+  font-size:22px;
+  cursor:pointer;
+}
+
+.duration{
+  margin:18px 0;
+  color:#d4d4d8;
+}
+
+.song-picker h3,.song-list h3{
+  margin:18px 0 12px;
+  font-size:22px;
+}
+
+.song-picker button{
+  background:#f4f4f5;
+  color:#111827;
+  border:none;
+  padding:11px 15px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.song{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#111827;
+  border:1px solid #273244;
+  padding:15px;
+  border-radius:16px;
+  margin-top:12px;
+}
+
+.song strong{
+  font-size:16px;
+}
+
+.song p{
+  color:#a1a1aa;
+  margin-top:5px;
+  font-size:14px;
+}
+
+.actions{
+  display:flex;
+  gap:6px;
+}
+
+.actions button{
+  width:31px;
+  height:31px;
+  border:none;
+  border-radius:9px;
+  cursor:pointer;
+}
+
+@media(max-width:700px){
+  .hero h1{font-size:34px}
+  .stats{grid-template-columns:1fr}
+} 
+.music-player{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  height:75px;
+  background:#111827;
+  border-top:1px solid #334155;
+  display:flex;
+  align-items:center;
+  gap:30px;
+  padding:0 20px;
+  z-index:1000;
+}
+
+.player-controls{
+  display:flex !important;
+  gap:12px !important;
+}
+
+.player-controls button{
+  width:42px !important;
+  height:42px !important;
+  border-radius:50% !important;
+  border:none !important;
+  background:#2563eb !important;
+  color:white !important;
+}
+
+.progress{
+  flex:1;
+  max-width:300px;
+  height:6px;
+  background:#334155;
+  border-radius:20px;
+}
+
+.progress-bar{
+  width:45% !important;
+  height:100% !important;
+  background:#22c55e !important;
+  border-radius:20px !important;
+}
+
+.dashboard{
+  padding-bottom:100px;
+} 
